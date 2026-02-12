@@ -120,9 +120,3 @@ Tech: Python · Flask · MySQL · Pandas · JS · HTML/CSS
 
 ### Thanks for stopping by
 If you'd like to collaborate, feel free to reach out.
-
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/fionaabad/fionaabad/output/github-contribution-grid-snake.svg" />
-</div>
